@@ -79,7 +79,7 @@ function App() {
 
   const scrollTo = (id: string) => { document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }); setMenuOpen(false); };
   const copyEmail = async () => {
-    const email = 'YOUR_EMAIL@example.com';
+    const email = 'takujakarasi@icloud.com';
     try { await navigator.clipboard.writeText(email); setCopied(true); window.setTimeout(() => setCopied(false), 1800); }
     catch { window.location.href = `mailto:${email}`; }
   };
